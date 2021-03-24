@@ -32,6 +32,10 @@ export class MyStore extends Store<MyStateModel> {
 ## Methods of the store
 | Method  | Description   | Arguments |
 | - | - | - |
+| hasCache | Return a boolean indicating if the store has cache |  |
+| setHasCache | Set the cache to true, and start the timeout | `hasCache: boolean` |
+| selectHasCache | Returns an observable with the state of the cache |  |
+| selectCache | Returns an observable with the cached state |  |
 | selectState   | Returns an observable with the state |  |
 | selectLoading | Returns an observable with the loading state |  |
 | selectError   | Returns an observable with the error state, or null if it's not set |  |
